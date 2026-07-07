@@ -1,0 +1,20 @@
+John:
+Tomorrow we'll deploy version 3.2.
+
+Mary:
+Before deployment take a database backup.
+
+John:
+Stop the application.
+
+Mary:
+Deploy the latest package.
+
+John:
+Restart the application.
+
+Mary:
+Verify all APIs.
+
+John:
+Notify the support team.

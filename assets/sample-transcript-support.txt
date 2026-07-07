@@ -1,0 +1,53 @@
+Customer (David):
+Hi, I'm calling because my internet has been down since this morning.
+
+Agent (Priya):
+I'm sorry to hear that. Let's take a look. Can you tell me if the RHD device has any lights on?
+
+Customer (David):
+Yes, there's one light blinking red.
+
+Agent (Priya):
+Okay. Is it the power light or the internet light that's blinking red?
+
+Customer (David):
+I think it's the internet light. The power light is solid green.
+
+Agent (Priya):
+Got it. Can you check that all the cables are firmly connected to the back of the device?
+
+Customer (David):
+Let me check... yes, they look connected.
+
+Agent (Priya):
+Thanks. Let's try restarting the device. Please unplug the power cable from the RHD.
+
+Customer (David):
+Okay, it's unplugged.
+
+Agent (Priya):
+Please wait 30 seconds, then plug it back in. If this doesn't fix it, we'll need to schedule a technician visit to check the line.
+
+Customer (David):
+Alright, I've plugged it back in.
+
+Agent (Priya):
+Great. It will take about two minutes to fully restart. Let's wait and watch the lights.
+
+Customer (David):
+Okay... the internet light just turned solid green now.
+
+Agent (Priya):
+Perfect. Can you check if the internet is working on your laptop or phone now?
+
+Customer (David):
+Yes! It's working now.
+
+Agent (Priya):
+Great, I'm glad that resolved it. If the issue happens again within 24 hours, please call us back and mention this case.
+
+Customer (David):
+Will do, thank you!
+
+Agent (Priya):
+You're welcome. Have a great day.
